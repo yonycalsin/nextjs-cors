@@ -1,0 +1,45 @@
+{
+  "name": "nextjs-cors",
+  "version": "3.0.2",
+  "description": "Nextjs-Cors is a node.js package to provide a middleware that can be used to enable CORS with various options in nextjs applications.",
+  "keywords": [
+    "nextjs-cors",
+    "next-cors",
+    "cors",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "next": "^15.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.6.0"
+  },
+  "peerDependencies": {
+    "next": ">=8.1.1-canary.54"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
